@@ -1,0 +1,4 @@
+scapy==2.7.0
+pyinstaller==6.18.0
+pystray==0.19.5
+pillow==12.1.0
